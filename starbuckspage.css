@@ -1,0 +1,252 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+img{
+    width: 100%;
+    height:573px;
+}
+section{
+    padding-top:2px;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    grid-template-rows: 586px 460px 361px 659px 545px 472px;
+    text-align: center;
+    align-items: center;
+}
+#firsth1{
+    font-size: 51px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+#secondh1{
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 1px;  
+}
+#thirdh1{
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+#fourthh1{
+    font-size: 48px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+#fifthh1{
+    font-size: 48px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+#sixthh1{
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 1px; 
+}
+p{
+    padding-left: 46px;
+    padding-right: 51px;
+    margin-top: 32px;
+}
+button{
+    margin-top: 32px;
+    background-color:rgb(50, 70, 47);
+    border-radius: 40px;
+    color: white;
+    border-color: aliceblue;
+    letter-spacing: 0px;
+    height: 37px;
+    width: 148px;
+    transition: 3s;
+    padding:10px;
+}
+#thirdb{
+     margin-top: 32px;
+    background-color:rgb(50, 70, 47);
+    border-radius: 40px;
+    color: white;
+    letter-spacing: 0px;
+    height: 37px;
+    width: 148px;
+    transition: 3s;
+    background-color: transparent;
+    padding:10px;
+}
+#fourthb{
+     margin-top: 32px;
+    background-color:rgb(50, 70, 47);
+    border-radius: 40px;
+    color: white;
+    letter-spacing: 0px;
+    height: 37px;
+    width: 125px;
+    transition: 3s;
+    background-color: transparent;
+    padding:10px;
+}
+#fifthb{
+     margin-top: 32px;
+    background-color:rgb(50, 70, 47);
+    border-radius: 40px;
+    color: white;
+    letter-spacing: 0px;
+    height: 37px;
+    width: 125px;
+    transition: 3s;
+    background-color: transparent;
+    padding:10px;
+}
+#sixthb{
+     margin-top: 32px;
+    background-color:rgb(50, 70, 47);
+    border-radius: 40px;
+    color:black;
+    letter-spacing: 0px;
+    height: 37px;
+    width: 125px;
+    transition: 3s;
+    background-color: transparent;
+    padding:10px;
+}
+button:active{
+    letter-spacing: 1px;
+    margin-top:25px;
+    
+    
+}
+#firstp{
+    font-size: 27px;
+    letter-spacing: 0px;
+    line-height: 38px;
+    margin-left: 7%;
+    margin-right: 7%;
+}
+#secondp{
+    font-size: 21px;
+    letter-spacing: 1px;
+    line-height: 38px;
+    padding-left: 7%;
+    padding-right: 7%;
+}
+#thirdp{
+      font-size: 18px;
+    letter-spacing: 1px;
+    line-height: 38px;
+    padding-left: 17%;
+    padding-right: 17%;
+}
+#fourthp{
+    font-size: 23px;
+    letter-spacing: 1px;
+    line-height: 39px;
+    padding-left: 18%;
+    padding-right: 16%;
+}
+#fifthp{
+    font-size: 31px;
+    letter-spacing: 0px;
+    line-height: 39px;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+#sixthp{
+    font-size: 24px;
+    letter-spacing: 0px;
+    line-height: 38px;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+
+#first{
+    grid-column-start: span 1;
+    margin-top: 15px;
+}
+#one{
+    background-color: rgb(247, 240, 228);
+    color: rgb(161, 37, 37);
+    grid-column-start: span 1;
+    margin-top: 12px;
+    height: 98%;
+    width: 100%;
+    padding-top: 142px;
+}
+#two{
+    background-color: rgb(247, 240, 228);
+    color: rgb(161, 37, 37);
+    grid-column-start: span 1;
+    margin-top: -3px;
+    width: 100%;
+    height: 86%;
+    padding-top: 80px;
+}
+#second{
+    grid-column-start: span 1; 
+
+}
+#img2{
+    height:50%;
+    width:100%;
+}
+#img3{
+    height:50%;
+    width: 100%;
+}
+#img6{
+    height:50%;
+    width: 100%;
+}
+#third{
+    grid-column-start: span 1;
+    margin-top: 15px; 
+}
+#three{
+    grid-column-start: span 1;
+    margin-top: 11px;
+    background-color: rgb(50, 70, 47);
+    color: white;
+    width: 100%;
+    height: 109%;
+    padding-top: 80px;
+}
+#four{
+    grid-column-start: span 1;
+    margin-top: 12px;
+    background-color: rgb(50, 70, 47);
+    color:white;
+    width: 100%;
+    height: 87%;
+    padding-top: 66px;
+}
+#fourth{
+    grid-column-start: span 1;
+    margin-top: 15px;
+ 
+}
+#fifth{
+    grid-column-start: span 1;
+    margin-top: 15px;
+}
+#five{
+    grid-column-start: span 1;
+    margin-top: 12px;
+    background-color: rgb(50, 70, 47);
+    color: white;
+    width: 100%;
+    height: 105%;
+    padding-top: 90px;
+}
+#six{
+    grid-column-start: span 1;
+    margin-top: 12px;
+    background-color: rgb(209, 209, 170);
+    width: 100%;
+    height: 84%;
+    padding-top: 90px;
+}
+#sixth{
+    grid-column-start: span 1;
+    margin-top: 15px;
+}
+
